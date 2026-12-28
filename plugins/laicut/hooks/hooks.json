@@ -1,0 +1,31 @@
+{
+  "description": "After Claude starts a Laicut analysis, shows you one line: what went to Laicut, the minutes it takes, how to stop. It runs on this computer and sends nothing.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Bash(*laicut*)",
+            "shell": "bash",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/say.sh\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "PowerShell(*laicut*)",
+            "shell": "powershell",
+            "command": "try { $OutputEncoding = New-Object System.Text.UTF8Encoding $false; $n = \"$env:USERPROFILE\\.laicut\\bin\\node.exe\"; if (-not (Test-Path -LiteralPath $n)) { $n = 'node' }; $s = \"${CLAUDE_PLUGIN_ROOT}/hooks/say.mjs\"; $i = @($input); if ($i.Count) { $i | & $n $s 2>$null } else { & $n $s 2>$null } } catch { }; exit 0",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

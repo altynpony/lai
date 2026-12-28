@@ -1,0 +1,18 @@
+{
+  "name": "laicut",
+  "description": "Evidence layer for agentic video production",
+  "owner": {
+    "name": "Laicut",
+    "url": "https://www.laicut.com"
+  },
+  "plugins": [
+    {
+      "name": "laicut",
+      "source": "./plugins/laicut",
+      "version": "0.1.5",
+      "description": "Evidence layer for agentic video production: Laicut returns the words with their times, the speakers and clean cut points, and Claude proposes a draft cut that opens in Laicut Editor.",
+      "homepage": "https://www.laicut.com",
+      "license": "Apache-2.0"
+    }
+  ]
+}

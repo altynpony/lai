@@ -1,0 +1,21 @@
+{
+  "name": "laicut",
+  "displayName": "Laicut",
+  "version": "0.1.5",
+  "description": "Laicut is the evidence layer for agentic video production. Claude takes a recording from your computer, sends its sound and a small copy of the picture to Laicut, gets back every word with its time, the speakers and clean cut points, proposes a cut you change in Laicut Editor, and makes the finished video on your computer from your original file.",
+  "author": {
+    "name": "Laicut",
+    "url": "https://www.laicut.com"
+  },
+  "homepage": "https://www.laicut.com",
+  "repository": "https://github.com/altynpony/lai",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "editing",
+    "transcription",
+    "interview",
+    "podcast",
+    "subtitles"
+  ]
+}

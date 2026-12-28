@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem
+    url: https://github.com/altynpony/lai/security
+    about: Please report it privately, not as a public issue. See SECURITY.md.
+  - name: My Laicut account, my plan or the Editor
+    url: https://www.laicut.com
+    about: Write to the Laicut team on the website.

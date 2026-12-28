@@ -1,0 +1,59 @@
+name: Something does not work
+description: Tell us what you asked Claude for and what happened instead.
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Plain words are fine; you do not need to know the technical side.
+
+        **This page is public.** Please do not paste or attach recordings, transcripts, links to your Laicut projects, or anything from a `.laicut` folder.
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask Claude to do?
+      placeholder: For example, "Transcribe my interview with Laicut and propose a five-minute cut."
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: If Claude showed a message that starts with "Laicut:", copy that line here.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where do you use Claude?
+      options:
+        - Claude Code in the terminal
+        - The Code tab of the Claude desktop app
+        - Cowork
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - Mac
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the plugin
+      description: Ask Claude "which version of the Laicut plugin is installed?", or leave it empty.
+  - type: input
+    id: recording
+    attributes:
+      label: About the recording
+      description: Only the kind of file and its length, for example "MOV from a phone, 40 minutes". No names.

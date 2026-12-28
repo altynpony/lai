@@ -1,0 +1,14 @@
+Laicut plugin for Claude
+Copyright 2026 Laicut
+
+The Apache License, Version 2.0, in the LICENSE file covers the code and
+the texts of this plugin.
+
+It does not cover the Laicut service that the plugin connects to, which is
+used under its own terms at https://www.laicut.com.
+
+It does not cover the Laicut name or the Laicut logo, including the icon
+files distributed with the plugin. They stay the property of Laicut and are
+not licensed for other use. As section 6 of the license says, the license
+gives no permission to use the names and marks of the licensor, except to
+say where the plugin comes from.
